@@ -46,7 +46,7 @@ reviewing every generated change before it merges.
 I maintain and contribute to widely used open-source tooling:
 
 * [**FakeRedis**](https://github.com/cunla/fakeredis-py) — a Python implementation of the Redis and Valkey servers for
-  testing without a running server (also published as FakeValkey); 40M+ downloads/month.
+  testing without a running server (also published as FakeValkey); 50M+ downloads/month.
   ![PyPI total downloads](https://img.shields.io/pepy/dt/fakeredis?label=downloads)
 * [**GitHub Actions Manager**](https://github.com/dsoftwareinc/ghactions-manager) — JetBrains IDE plugin (Kotlin) for
   managing GitHub Actions workflows without leaving the IDE, sold on the

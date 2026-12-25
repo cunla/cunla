@@ -52,14 +52,20 @@ I maintain and contribute to widely used open-source tooling:
   managing GitHub Actions workflows without leaving the IDE, sold on the
   [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/19347-github-actions-manager); 800K+ downloads.
   ![JetBrains Marketplace downloads](https://img.shields.io/jetbrains/plugin/d/com.dsoftware.ghtoolbar?label=downloads)
+* [**gh actions-manager**](https://github.com/dsoftwareinc/gh-actions-manager) — GitHub CLI extension (Go) for debugging
+  CI failures in the terminal: browse runs, jobs, and step-by-step logs, approve deployments, download artifacts, and
+  update outdated actions.
+* [**GitHub Actions Manager for OpenIDEA**](https://github.com/dsoftwareinc/openidea-ghactions-mgr) — plugin (Rust) for
+  the [OpenIDEA](https://openidea.sh) IDE to follow workflow runs, jobs, logs, and annotations in a tool window.
 * [**Django Commons**](https://github.com/django-commons) — founding board member (2024–present) of an organization
-  that keeps community Django packages maintained; its GitHub org management (~100 members, ~20 projects) is automated
+  that keeps community Django packages maintained; its GitHub org management (~100 members, ~40 projects) is automated
   with OpenTofu and GitHub Actions.
 * [**django-tasks-scheduler**](https://github.com/django-commons/django-tasks-scheduler) — schedule, run, and monitor
   background jobs (one-off, repeating, and cron) from the Django admin; in production at several companies.
-* [**wiwik**](https://github.com/dsoftwareinc/wiwik) — a Q&A knowledge base where engineering teams ask, share, and
-  learn about their own technology (Django, Postgres, Redis, Kubernetes, Helm, Slack API); in production at several
-  companies.
+
+If my open-source work saves you time, please consider sponsoring it:
+
+[![Sponsor cunla on GitHub](https://img.shields.io/badge/Sponsor-%23EA4AAA.svg?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/cunla)
 
 ## Available for Work
 
@@ -79,6 +85,9 @@ Reach me at [daniel@moransoftware.ca](mailto:daniel@moransoftware.ca) or on
 
 ## Technologies I work with
 
+![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-%23000000.svg?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+
 ![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-%23419185.svg?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -87,6 +96,9 @@ Reach me at [daniel@moransoftware.ca](mailto:daniel@moransoftware.ca) or on
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/spring%20boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+
+![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
 
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
